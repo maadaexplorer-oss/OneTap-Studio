@@ -12,7 +12,7 @@ jobs:
       - name: Checkout source
         uses: actions/checkout@v4
       - name: Unzip source
-        run: unzip -o OneTap-Studio-Professional-Source.zip
+        run: for f in *.zip; do unzip -o "$f"; done
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
